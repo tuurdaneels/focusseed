@@ -21,7 +21,7 @@
   </header>
 
   <h1>Privacybeleid</h1>
-  <p class="updated">Laatst bijgewerkt op 1 december 2026</p>
+  <p class="updated">Laatst bijgewerkt op 2 december 2026</p>
 
   <div class="card">
     <p><strong>Kort:</strong> Focusseed bewaart alleen wat nodig is om samen te studeren: je naam, je @gebruikersnaam, je eiland, je focussessies en wie je vrienden zijn. Geen advertenties, geen tracking, geen analytics, en we verkopen niets. Je kan je account en al je gegevens op elk moment zelf verwijderen in de app.</p>
@@ -40,6 +40,8 @@
       <tr><td>Focussessies: vak, start- en eindtijd, aantal minuten, gelukt of niet</td><td>Voor de Studiezaal (wie nu studeert), het klassement, het groepsdoel en samen-sessies.</td></tr>
       <tr><td>Vrienden, vriendverzoeken, groepen en groepslidmaatschappen</td><td>Om de sociale functies te laten werken.</td></tr>
       <tr><td>Duimpjes die je geeft en krijgt</td><td>Om elkaar aan te moedigen.</td></tr>
+      <tr><td>Samen-sessies: wie meedoet, vak, duur, en een FaceTime-link als de maker die klaarzet</td><td>Om samen tegelijk te starten. De FaceTime-link zien alleen de deelnemers.</td></tr>
+      <tr><td>Pushmeldingen: het pushadres van je toestel (een token van Apple), welke meldingen je aan of uit zet, en welke meldingen kort geleden verstuurd zijn</td><td>Om je te laten weten dat iemand je een vriendverzoek stuurt, een vriend begint te studeren of je uitnodigt om samen te studeren. Het overzicht van verstuurde meldingen wordt na 2 dagen gewist.</td></tr>
       <tr><td>Wie je blokkeerde, en meldingen die je doet (reden en eventuele uitleg)</td><td>Om je te beschermen en misbruik aan te pakken.</td></tr>
       <tr><td>Technische logboeken van de server, met onder meer IP-adres en tijdstip</td><td>Beveiliging en foutopsporing. Ze worden automatisch na korte tijd gewist.</td></tr>
     </tbody>
@@ -50,7 +52,7 @@
   <ul>
     <li><strong>Screen Time:</strong> welke apps je tijdens een sessie blokkeert, kies je via Apple. Focusseed krijgt daarvan alleen versleutelde verwijzingen en kan niet zien welke apps het zijn. Die keuze verlaat je toestel niet.</li>
     <li>Je zaadjes, kisten, collectie en instellingen worden op je toestel bewaard.</li>
-    <li>Meldingen (bv. "je sessie is klaar") worden op je toestel gepland, niet via een server verstuurd.</li>
+    <li>Herinneringen over je eigen sessie (bv. "je sessie is klaar") worden op je toestel gepland, niet via een server verstuurd. Ook de timer op je vergrendelscherm en de widget op je beginscherm werken alleen met gegevens op je toestel.</li>
   </ul>
 
   <h2>Wie wat ziet</h2>
@@ -64,7 +66,7 @@
   <p>We verkopen geen gegevens en delen ze niet met adverteerders. We gebruiken twee diensten om de app te laten werken:</p>
   <ul>
     <li><strong>Supabase</strong> host de databank en de login. Supabase verwerkt de gegevens alleen in onze opdracht, onder een verwerkersovereenkomst. Als gegevens daarbij buiten de Europese Economische Ruimte terechtkomen, gebeurt dat met de standaardcontractbepalingen van de Europese Commissie.</li>
-    <li><strong>Apple</strong>, als je inlogt met Apple. Verwijder je je account, dan trekken we die koppeling bij Apple ook in.</li>
+    <li><strong>Apple</strong>, als je inlogt met Apple. Verwijder je je account, dan trekken we die koppeling bij Apple ook in. Pushmeldingen over vrienden en samen-sessies gaan via de pushdienst van Apple (APNs) naar je toestel.</li>
   </ul>
 
   <h2>Waarom we dit mogen (rechtsgrond)</h2>
@@ -88,7 +90,7 @@
 
   <h2 lang="en">Summary in English</h2>
   <div lang="en">
-    <p>Focusseed is a study app by Tuur Daneels (Belgium). We store only what is needed for studying together: an account id (from Sign in with Apple or an anonymous account), your display name, @username, colour and friend code, your island, your focus sessions, friends, groups, likes, blocks and reports. Friends and group members can see your island, whether you are studying right now and your minutes this week. Screen Time app selections, your seeds and inventory stay on your device. No ads, no tracking, no analytics, nothing is sold. Data is hosted by Supabase as our processor. You can delete your account and all its data at any time in the app; for Sign in with Apple we also revoke the token. Contact: <a href="mailto:hello@tuurdaneels.be">hello@tuurdaneels.be</a>.</p>
+    <p>Focusseed is a study app by Tuur Daneels (Belgium). We store only what is needed for studying together: an account id (from Sign in with Apple or an anonymous account), your display name, @username, colour and friend code, your island, your focus sessions, together sessions (including an optional FaceTime link, visible only to participants), friends, groups, likes, blocks and reports, plus your device push token and notification settings so we can send friend and study notifications through Apple Push Notification service. Friends and group members can see your island, whether you are studying right now and your minutes this week. Screen Time app selections, your seeds and inventory stay on your device. No ads, no tracking, no analytics, nothing is sold. Data is hosted by Supabase as our processor. You can delete your account and all its data at any time in the app; for Sign in with Apple we also revoke the token. Contact: <a href="mailto:hello@tuurdaneels.be">hello@tuurdaneels.be</a>.</p>
   </div>
 
   <footer>© 2026 Tuur Daneels · <a href="./">Focusseed</a> · <a href="mailto:hello@tuurdaneels.be">hello@tuurdaneels.be</a></footer>
